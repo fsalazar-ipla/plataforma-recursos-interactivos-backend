@@ -1,2 +1,11 @@
 venv/
+.venv/
 __pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Secretos y configuración personal
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
